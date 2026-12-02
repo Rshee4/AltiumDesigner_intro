@@ -1,0 +1,14 @@
+# Altium Designer auto-generated folders
+History/
+__Previews/
+Project Outputs*/
+*Logs/
+
+# Altium Designer temporary and backup files
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.LOG
+*.htm
+*.html
+*.dat
